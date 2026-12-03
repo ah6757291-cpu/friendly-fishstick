@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="am">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>በድረዲን መድረሳ ቁርአንና ኢስላማዊ እውቀት ማእከል</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 16px;
+      font-family: system-ui, -apple-system, Arial, sans-serif;
+      line-height: 1.7;
+      color: #1f2937;
+      background-color: #f9fafb;
+    }
+
+    /* የላይኛው ዋና ባነር (Hero Section) */
+    .hero {
+      background-color: #065f46;
+      color: #ffffff;
+      padding: 24px 18px;
+      border-radius: 12px;
+      text-align: center;
+      margin-bottom: 20px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    }
+
+    .hero h1 {
+      margin: 0 0 12px 0;
+      font-size: 24px;
+      line-height: 1.4;
+    }
+
+    .hero p {
+      margin: 0;
+      font-size: 15px;
+      color: #ecfdf5;
+    }
+
+    /* የቁርአን/ሐዲስ ጥቅስ ሳጥን */
+    .quote-box {
+      background-color: #ffffff;
+      border-right: 4px solid #065f46;
+      border-left: 4px solid #065f46;
+      padding: 18px;
+      border-radius: 10px;
+      text-align: center;
+      margin-bottom: 24px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    }
+
+    .arabic {
+      font-size: 22px;
+      color: #065f46;
+      margin: 6px 0;
+    }
+
+    .badge {
+      display: inline-block;
+      background-color: #d1fae5;
+      color: #065f46;
+      font-weight: bold;
+      font-size: 13px;
+      padding: 4px 14px;
+      border-radius: 50px;
+      margin-top: 8px;
+    }
+
+    /* ክፍሎች (Cards) */
+    .section {
+      background-color: #ffffff;
+      padding: 18px;
+      border-radius: 12px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    }
+
+    h2 {
+      color: #065f46;
+      margin-top: 0;
+      border-bottom: 2px solid #e5e7eb;
+      padding-bottom: 8px;
+      font-size: 20px;
+    }
+
+    h3 {
+      color: #047857;
+      margin-bottom: 4px;
+      font-size: 17px;
+    }
+
+    h4 {
+      color: #111827;
+      margin: 14px 0 4px 0;
+      font-size: 16px;
+    }
+
+    p {
+      margin-top: 0;
+      margin-bottom: 12px;
+    }
+
+    /* ሰንጠረዥ (Table) */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+
+    th, td {
+      border: 1px solid #d1d5db;
+      padding: 10px 12px;
+      text-align: left;
+      font-size: 14px;
+    }
+
+    th {
+      background-color: #065f46;
+      color: #ffffff;
+    }
+
+    tr:nth-child(even) {
+      background-color: #f3f4f6;
+    }
+
+    /* እሴቶች ዝርዝር */
+    .values-list {
+      padding-left: 18px;
+      margin: 0;
+    }
+
+    .values-list li {
+      margin-bottom: 8px;
+    }
+
+    /* የምዝገባ ቅጽ (Registration Form) */
+    .form-group {
+      margin-bottom: 14px;
+    }
+
+    label {
+      display: block;
+      font-weight: bold;
+      margin-bottom: 6px;
+      color: #374151;
+      font-size: 14px;
+    }
+
+    input[type="text"],
+    input[type="tel"],
+    select {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #d1d5db;
+      border-radius: 8px;
+      font-size: 15px;
+      background-color: #f9fafb;
+    }
+
+    input:focus, select:focus {
+      outline: none;
+      border-color: #065f46;
+      background-color: #ffffff;
+    }
+
+    .btn-submit {
+      width: 100%;
+      background-color: #065f46;
+      color: #ffffff;
+      border: none;
+      padding: 14px;
+      font-size: 16px;
+      font-weight: bold;
+      border-radius: 8px;
+      cursor: pointer;
+      margin-top: 6px;
+    }
+
+    .btn-submit:hover {
+      background-color: #047857;
+    }
+
+    /* አድራሻ (Footer / Address) */
+    .contact-box {
+      background-color: #065f46;
+      color: #ffffff;
+      padding: 20px 18px;
+      border-radius: 12px;
+      margin-bottom: 10px;
+    }
+
+    .contact-box h2 {
+      color: #ffffff;
+      border-bottom: 1px solid #34d399;
+    }
+
+    .contact-box p {
+      margin-bottom: 8px;
+      font-size: 15px;
+    }
+
+    .contact-box a {
+      color: #a7f3d0;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ዋና መግቢያ -->
+  <div class="hero">
+    <h1>ልጆችዎን በቁርአን ብርሃን እና በመልካም ስነ-ምግባር ያሳድጉ</h1>
+    <p>በድረዲን መድረሳ ልጆች ቅዱስ ቁርአንን በትክክለኛ ተጅዊድ እንዲያነቡ፣ እንዲሀፍዙ እና እስላማዊ ስነ-ምግባርን እንዲላበሱ በዘመናዊ እና ፍቅር በተሞላበት አቀራረብ እናስተምራለን።</p>
+  </div>
+
+  <!-- ሐዲስ -->
+  <div class="quote-box">
+    <p class="arabic">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+    <p class="arabic">«خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ»</p>
+    <p>«ከእናንተ መካከል ከሁሉም በላጩ ቁርአንን የተማረ እና ያስተማረ ነው።»</p>
+    <span class="badge">ሶሒሕ አል-ቡኻሪ</span>
+  </div>
+
+  <!-- ለምን በድረዲን -->
+  <div class="section">
+    <h2>ለምን በድረዲን?</h2>
+    
+    <h4>1. 📖 ብቁ አስተማሪዎች</h4>
+    <p>በቁርአንና በሸሪአ ሳይንስ የተማሩ፣ ልምድ ያላቸው አስተማሪዎች</p>
+
+    <h4>2. 📚 ሙሉ የትምህርት ስርዓት</h4>
+    <p>ከንባብ እስከ ሂፍዝ፣ ከተጅዊድ እስከ ፊቅህ</p>
+
+    <h4>3. 🕌 ምቹ አካባቢ</h4>
+    <p>ለሁሉም ዕድሜ የተዘጋጀ፣ ደህንነቱ የተጠበቀ የመማሪያ ስፍራ</p>
+  </div>
+
+  <!-- ፕሮግራሞች -->
+  <div class="section">
+    <h2>ፕሮግራሞች</h2>
+    <table>
+      <tr>
+        <th>ፕሮግራም</th>
+        <th>አጭር መግለጫ</th>
+      </tr>
+      <tr>
+        <td>የቁርአን ንባብ</td>
+        <td>ቁርአንን ከመሠረቱ ጀምሮ በትክክል ማንበብ</td>
+      </tr>
+      <tr>
+        <td>ሂፍዝ</td>
+        <td>ቁርአንን ሙሉ ለሙሉ ማሀፈዝ</td>
+      </tr>
+      <tr>
+        <td>ተጅዊድ</td>
+        <td>የቁርአን ንባብ ህግጋቶችን ማወቅ</td>
+      </tr>
+      <tr>
+        <td>የሸሪአ ሳይንሶች</td>
+        <td>ፊቂህ፣ ተውሂድ፣ ሐዲስ፣ ሲራ፣ ሉጋ እና ሌሎችም</td>
+      </tr>
+      <tr>
+        <td>የዐረብኛ ቋንቋ</td>
+        <td>የአረብኛን ቋንቋ መረዳት</td>
+      </tr>
+      <tr>
+        <td>ተፍሲር</td>
+        <td>የቁርአን ትርጉምና ትምህርት</td>
+      </tr>
+    </table>
+  </div>
+
+  <!-- ስለ እኛ -->
+  <div class="section">
+    <h2>ℹ️ ስለ እኛ</h2>
+
+    <h3>ታሪክ</h3>
+    <p>በድረዲን ቁርአንና የሸሪአ እውቀት ማእከል የተቋቋመው በ1980 ዓ.ም. ሲሆን፣ ዓላማውም ማህበረሰቡ ቁርአንን በትክክል እንዲማርና የሸሪአን እውቀት እንዲቀስም ማድረግ ነው።</p>
+
+    <h3>ራዕይ</h3>
+    <p>በቁርአንና በሸሪአ እውቀት የተካነ፣ በስነ-ምግባር የተጌጠ ትውልድ ማፍራት።</p>
+
+    <h3>ተልዕኮ</h3>
+    <p>ጥራት ያለው የቁርአንና የሸሪአ ትምህርት በማቅረብ፣ ለሁሉም የዕድሜ ክልል ተደራሽ በማድረግ እና ተማሪዎችን በእውቀትና በስነ-ምግባር ማነጽ።</p>
+
+    <h3>እሴቶች</h3>
+    <ul class="values-list">
+      <li><strong>ኢህሳን —</strong> ስራን በላጭነት ማከናወን</li>
+      <li><strong>እውቀት —</strong> ለእውቀት ቀጣይ ፍለጋ</li>
+      <li><strong>አክብሮት —</strong> ለሁሉም ተማሪና አስተማሪ</li>
+      <li><strong>ታማኝነት —</strong> በትምህርትና በአስተዳደር</li>
+    </ul>
+  </div>
+
+  <!-- የምዝገባ ቅጽ -->
+  <div class="section">
+    <h2>📝 የተማሪ መመዝገቢያ ቅጽ</h2>
+    <form id="registerForm">
+      <div class="form-group">
+        <label for="fname">የተማሪ ስም (First Name):</label>
+        <input type="text" id="fname" name="fname" placeholder="ለምሳሌ፦ ሐኒፍ" required>
+      </div>
+
+      <div class="form-group">
+        <label for="lname">የአባት ስም (Last Name):</label>
+        <input type="text" id="lname" name="lname" placeholder="ለምሳሌ፦ ረመዳን" required>
+      </div>
+
+      <div class="form-group">
+        <label for="phone">የወላጅ/ተማሪ ስልክ ቁጥር:</label>
+        <input type="tel" id="phone" name="phone" placeholder="09..." required>
+      </div>
+
+      <div class="form-group">
+        <label for="program">የሚመረጥ ፕሮግራም:</label>
+        <select id="program" name="program">
+          <option value="reading">የቁርአን ንባብ</option>
+          <option value="hifz">ሂፍዝ</option>
+          <option value="tajweed">ተጅዊድ</option>
+          <option value="sharia">የሸሪአ ሳይንሶች</option>
+          <option value="arabic">የዐረብኛ ቋንቋ</option>
+        </select>
+      </div>
+
+      <button type="submit" class="btn-submit">በ WhatsApp ይመዝገቡ (Submit)</button>
+    </form>
+  </div>
+
+  <!-- አድራሻችን -->
+  <div class="contact-box">
+    <h2> አድራሻችን</h2>
+    <p><strong>አድራሻ፦</strong> ወልቂጤ ዞን ፖሊስ ጣቢያ ፊት ለፊት</p>
+    <p><strong>ስልክ፦</strong> <a href="tel:+251928671266">+251 928 671 266</a></p>
+    <p><strong>ኢሜይል፦</strong> <a href="mailto:info@bedredin.com">info@bedredin.com</a></p>
+    <p><strong>Telegram፦</strong> @bedredin_center</p>
+  </div>
+
+  <!-- JavaScript: የምዝገባ ቅጹን በቀጥታ ወደ WhatsApp መላኪያ -->
+  <script>
+    const form = document.getElementById("registerForm");
+
+    form.addEventListener("submit", function (event) {
+      event.preventDefault();
+
+      const fname = document.getElementById("fname").value.trim();
+      const lname = document.getElementById("lname").value.trim();
+      const phone = document.getElementById("phone").value.trim();
+      const programSelect = document.getElementById("program");
+      const program = programSelect.options[programSelect.selectedIndex].text;
+
+      const madrasaWhatsApp = "251928671266";
+
+      const message =
+        "ሰላም! አዲስ የተማሪ ምዝገባ ጥያቄ፦\n" +
+        "• ስም፦ " + fname + " " + lname + "\n" +
+        "• ስልክ፦ " + phone + "\n" +
+        "• ፕሮግራም፦ " + program;
+
+      const whatsappUrl =
+        "https://wa.me/" + madrasaWhatsApp + "?text=" + encodeURIComponent(message);
+
+      window.open(whatsappUrl, "_blank");
+      form.reset();
+    });
+  </script>
+
+</body>
+  </html>
+  
